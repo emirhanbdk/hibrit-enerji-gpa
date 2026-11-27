@@ -1,0 +1,38 @@
+GPA Optimizasyonu Başlıyor - Toplam 20 Çalıştırma
+==========================================
+Run  1 → NPC: 25482.91 $ | NPV=25, NWT=1, NBat=49
+Run  2 → NPC: 25482.91 $ | NPV=25, NWT=1, NBat=49
+Run  3 → NPC: 25482.91 $ | NPV=25, NWT=1, NBat=49
+Run  4 → NPC: 25482.91 $ | NPV=25, NWT=1, NBat=49
+Run  5 → NPC: 25482.91 $ | NPV=25, NWT=1, NBat=49
+Run  6 → NPC: 25482.91 $ | NPV=25, NWT=1, NBat=49
+Run  7 → NPC: 25482.91 $ | NPV=25, NWT=1, NBat=49
+Run  8 → NPC: 25482.91 $ | NPV=25, NWT=1, NBat=49
+Run  9 → NPC: 25482.91 $ | NPV=25, NWT=1, NBat=49
+Run 10 → NPC: 25482.91 $ | NPV=25, NWT=1, NBat=49
+Run 11 → NPC: 25482.91 $ | NPV=25, NWT=1, NBat=49
+Run 12 → NPC: 25482.91 $ | NPV=25, NWT=1, NBat=49
+Run 13 → NPC: 25482.91 $ | NPV=25, NWT=1, NBat=49
+Run 14 → NPC: 25482.91 $ | NPV=25, NWT=1, NBat=49
+Run 15 → NPC: 25482.91 $ | NPV=25, NWT=1, NBat=49
+Run 16 → NPC: 25482.91 $ | NPV=25, NWT=1, NBat=49
+Run 17 → NPC: 25482.91 $ | NPV=25, NWT=1, NBat=49
+Run 18 → NPC: 25482.91 $ | NPV=25, NWT=1, NBat=49
+Run 19 → NPC: 25482.91 $ | NPV=25, NWT=1, NBat=49
+Run 20 → NPC: 25482.91 $ | NPV=25, NWT=1, NBat=49
+
+==========================================
+=== GPA SONUÇ ÖZETİ (20 Çalıştırma) ===
+==========================================
+En iyi NPC      : 25482.91 $
+En kötü NPC     : 25482.91 $
+Ortalama NPC    : 25482.91 $
+Standart sapma  : 0.00 $
+Medyan NPC      : 25482.91 $
+
+--- GLOBAL EN İYİ ÇÖZÜM (Run 1) ---
+NPV  = 25
+NWT  = 1
+NBat = 49
+NPC  = 25482.91 $
+COE  = 0.1662 $/kWh
